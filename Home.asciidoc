@@ -1,0 +1,11 @@
+= Interscript
+
+== Responsibilities
+
+* Cyrl scripts: @andrew2net @camobap
+* Greek scripts: @opoudjis
+* Deva scripts: @bilashsaha
+* CJK scripts: @chaaklau
+* Arabic scripts: @AhMohsen46
+* Bengali script: @abunashir
+* Georgian script: antonsviridenko
